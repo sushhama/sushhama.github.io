@@ -10,6 +10,6 @@ export const SITE_CONFIG = {
     LINKEDIN: process.env.NEXT_PUBLIC_LINKEDIN_URL || "#",
     CONTACT: {
         EMAIL: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "sushma.gupta87@gmail.com",
-        PHONE: "8010148903",
+        PHONE: "7827248903",
       }
   } as const;
