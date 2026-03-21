@@ -17,7 +17,7 @@ export default function Name() {
       'q': 1, 'r': 2, 's': 3, 't': 4, 'u': 6, 'v': 6, 'w': 6, 'x': 6,
       'y': 1, 'z': 7,'0':0,'1':1,'2':2,'3':3,'4':4,'5':5,'6':6,'7':7,'8':8,'9':9
     }
-    const nameStr = name.replace(" ","").toLocaleLowerCase().split("");
+    const nameStr = name.replaceAll(" ","").toLocaleLowerCase().split("");
     console.log(nameStr)
     return nameStr.reduce((a,cL)=>{return a +letter_numbers[cL]},0);
     
